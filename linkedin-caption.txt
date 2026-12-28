@@ -1,0 +1,7 @@
+I installed the JDK, configured my Java environment and ran my first small program. ☕
+
+A simple start to learning Java.
+
+GitHub: <paste your repository link>
+
+#Java #JDK #LearningInPublic
